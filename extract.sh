@@ -30,7 +30,7 @@ find . \
         include_file=true
     else
         case "$extension" in
-            py|js|ts|jsx|tsx|html|css|json|md|yml|yaml|ini|conf|txt|cpp|h|ino|c|properties|sh|ps1|bat|cmd)
+            py|js|ts|jsx|tsx|html|css|json|md|yml|yaml|ini|conf|txt|cpp|h|ino|c|properties|sh|ps1|bat|cmd|example)
                 include_file=true
                 ;;
         esac
